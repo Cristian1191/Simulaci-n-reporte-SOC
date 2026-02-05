@@ -1,7 +1,7 @@
 # 🛡️ Informe de Incidente de Seguridad: SOC-2026-001
 
 **Estado:** 🔴 Cerrado / Mitigado  
-**Analista:** Cristian Josue Bernal Nuñez  
+**Analista:** Cristian J.
 **ID de Incidente:** 2026-02-05-34204  
 **Severidad:** ALTA
 
