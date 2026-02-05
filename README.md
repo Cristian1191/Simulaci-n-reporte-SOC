@@ -62,4 +62,3 @@ Para neutralizar la amenaza y fortalecer el sistema, se aplicaron/recomendaron l
     * Cambio del puerto SSH por defecto (22) para reducir el ruido de bots básicos.
 
 ---
-*Este informe ha sido generado para demostrar competencias en monitoreo de seguridad, análisis de logs y respuesta ante incidentes para posiciones de Analista SOC Blue Team.*
